@@ -1,0 +1,20 @@
+[project]
+name = "py32-led"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Eric Foley", email = "ericdfoley@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "cmsis-pack-manager>=0.6.0",
+    "pyocd>=0.42.0",
+]
+
+[project.scripts]
+py32-led = "py32_led:main"
+
+[build-system]
+requires = ["uv_build>=0.10.0,<0.11.0"]
+build-backend = "uv_build"
